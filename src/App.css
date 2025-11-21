@@ -1,0 +1,46 @@
+.header {
+  padding-right: 10px;
+}
+
+.h100 {
+  /* 64px height of header + 20px paddings */
+  height: calc(100vh - 84px);
+}
+.eventRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10px;
+}
+
+.eventDescription {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.eventGuest {
+  font-size: 11px;
+  font-weight: 500;
+  color: #999;
+  flex-shrink: 0;
+}
+
+.eventText {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.eventDescription--completed .eventText {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.eventGuest--me {
+  color: #1677ff;
+}
