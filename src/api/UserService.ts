@@ -4,8 +4,6 @@ import axios from 'axios';
 import type { IUser } from '../models/IUser';
 import { storage } from '../utils/storage';
 
-const USERS_URL = `${import.meta.env.BASE_URL}mockUsers.json`;
-
 export const UserService = {
   async getUsers(): Promise<IUser[]> {
     const stored = storage.getUsers();
@@ -13,7 +11,7 @@ export const UserService = {
       return stored;
     }
 
-    const response = await axios.get<IUser[]>(USERS_URL);
+    const response = await axios.get<IUser[]>('mockUsers.json');
 
     const users = response.data.map((user) => ({
       id: user.id,
