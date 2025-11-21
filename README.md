@@ -1,4 +1,4 @@
-# Test Task Calendar
+# Simple Task Calendar
 
 A small React + TypeScript calendar application with authentication, event management and local persistence.  
 Originally built as a test assignment and then extended to showcase idiomatic Redux Toolkit and basic auth flows.
